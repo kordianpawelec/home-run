@@ -1,5 +1,4 @@
 from home.cli import main
-
 def run():
     main()
 

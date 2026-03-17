@@ -1,11 +1,9 @@
-import os
-import json
-from dotenv import load_dotenv
-
-load_dotenv()
-
-
-LOCAL_MOVIES = os.getenv("LOCAL_MOVIES")
-QBIT_PORT = json.loads(os.getenv("QBIT_PORT"))
-LOCAL_QBIT_CONFIG = os.getenv("LOCAL_QBIT_CONFIG")
+LOCAL_MOVIES = "/Users/kordian/HomeLab/homelab-api/jellyfin/movies"
+LOCAL_QBIT_CONFIG = "/Users/kordian/qbit-conf"
 QBIT_IMG = "lscr.io/linuxserver/qbittorrent:latest"
+QBIT_WEBUI_PORT = 8099
+QBIT_BASE_URL = f"http://localhost:{QBIT_WEBUI_PORT}"
+QBIT_PORT = {f"{QBIT_WEBUI_PORT}/tcp": QBIT_WEBUI_PORT, "6881/tcp": 6881, "6881/udp": 6881}
+QBIT_USER = "admin"
+QBIT_PASS = "kordian"
+CONTAINER_NAME = "qbit-container"

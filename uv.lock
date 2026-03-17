@@ -115,6 +115,7 @@ dependencies = [
     { name = "docker" },
     { name = "pydantic" },
     { name = "python-dotenv" },
+    { name = "requests" },
 ]
 
 [package.metadata]
@@ -122,6 +123,7 @@ requires-dist = [
     { name = "docker", specifier = ">=7.1.0" },
     { name = "pydantic", specifier = ">=2.12.5" },
     { name = "python-dotenv", specifier = ">=1.2.2" },
+    { name = "requests", specifier = ">=2.32.5" },
 ]
 
 [[package]]
